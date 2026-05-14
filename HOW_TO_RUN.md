@@ -62,6 +62,26 @@ npm run tunnel
 
 ---
 
+## 5. Публикация на GitHub Pages
+
+Проект настроен для GitHub Pages Project Pages в репозитории `CipherProject`.
+После сборки файлы из папки `dist` должны открываться по адресу:
+```
+https://<user>.github.io/CipherProject/
+```
+
+Внутренние страницы используют hash-routing, поэтому рабочие ссылки выглядят так:
+```
+https://<user>.github.io/CipherProject/#/cipher/caesar
+https://<user>.github.io/CipherProject/#/cipher/atbash
+https://<user>.github.io/CipherProject/#/cipher/vigenere
+https://<user>.github.io/CipherProject/#/cipher/rail-fence
+```
+
+Такой формат нужен, чтобы GitHub Pages не отдавал 404 при открытии страниц шифров напрямую.
+
+---
+
 ## Структура проекта
 
 ```

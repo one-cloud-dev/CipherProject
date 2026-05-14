@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router-dom'
+import { createHashRouter } from 'react-router-dom'
 import { HomePage } from '@/pages/HomePage'
 import { CaesarPage } from '@/pages/cipher/CaesarPage'
 import { AtbashPage } from '@/pages/cipher/AtbashPage'
@@ -6,7 +6,7 @@ import { VigenerePage } from '@/pages/cipher/VigenerePage'
 import { RailFencePage } from '@/pages/cipher/RailFencePage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     path: '/',
     element: <HomePage />,

@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion'
 import { ChevronDown, Terminal, Zap } from 'lucide-react'
-import { Link } from 'react-router-dom'
 
 const container = {
   hidden: { opacity: 0 },
@@ -16,6 +15,10 @@ const item = {
 }
 
 export function HeroSection() {
+  function scrollToSection(id: string) {
+    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  }
+
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center px-6 text-center">
       {/* Status badge */}
@@ -84,13 +87,21 @@ export function HeroSection() {
 
         {/* CTA buttons */}
         <motion.div variants={item} className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="#ciphers" className="btn-primary inline-flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => scrollToSection('ciphers')}
+            className="btn-primary inline-flex items-center gap-2"
+          >
             <Zap size={16} />
             Выбрать шифр
-          </a>
-          <a href="#about" className="btn-outline inline-flex items-center gap-2">
+          </button>
+          <button
+            type="button"
+            onClick={() => scrollToSection('about')}
+            className="btn-outline inline-flex items-center gap-2"
+          >
             Как это работает?
-          </a>
+          </button>
         </motion.div>
       </motion.div>
 
